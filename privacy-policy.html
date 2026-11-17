@@ -13,7 +13,7 @@
 <nav aria-label="Language">
 <a href="#ko">한국어</a> · <a href="#en">English</a>
 </nav>
-<p class="meta">시행일 / Effective date: 2026-11-06</p>
+<p class="meta">시행일 / Effective date: 2026-11-17</p>
 <article lang="ko" id="ko">
 <h1>FastGuard 개인정보처리방침</h1>
 <section>
@@ -42,8 +42,15 @@
 <br>1.5.2 이후의 백업 선택 기능에서는 기존 백업이 발견되면 복원·현재 기기 기록으로 교체·나중에 선택 중 처리 방법을 확인합니다. 선택을 미루거나 확인에 실패한 동안 자동 백업을 멈춥니다. 백업 사용을 확인한 뒤에는 수동 백업 외에 앱이 백그라운드로 갈 때와 단식 종료 화면을 열 때 자동 백업을 시도합니다. Google 연결 해제는 이후 백업을 멈추지만 이미 있는 백업을 삭제하지 않습니다.</p>
 </section>
 <section>
+<h2>4-1. 선택적 새 기능 소식 — Firebase Cloud Messaging</h2>
+<p>이 기능을 지원하는 Android 버전에서는 설정에서 ‘새 기능 소식 받기’를 직접 켠 경우 주요 기능 출시 소식을 받을 수 있습니다. 기본값은 꺼짐이며 단식·퇴근 행동 알림과 별도로 선택합니다. 신청하지 않아도 기존 무료 기능과 구매한 Pro 기능을 사용할 수 있습니다.</p>
+<p>메시지를 전달하기 위해 Google의 Firebase Cloud Messaging(FCM)을 사용합니다. Firebase 설치 ID와 메시지 전달용 등록 식별자, 앱 버전 및 SDK·기기 정보가 처리되며, 선택한 한국어 또는 영어 소식 그룹의 가입·해제 정보를 Firebase에 전달합니다. 운영자는 개별 기기 토큰이나 수신자 명부를 별도 서버에 저장하지 않습니다. 단식·회고·행동 기록, 건강 정보, 결제 정보, 이름이나 이메일을 소식의 대상 선정 또는 메시지 내용으로 전송하지 않습니다.</p>
+<p>수신 선택, 소식 언어와 중복 알림 방지 내역은 해당 기기에 저장하고 Drive 백업이나 Android 기기 백업에 포함하지 않습니다. 새로 설치하거나 다른 기기로 옮기면 다시 선택해야 합니다. 앱에서 수신을 끄면 해당 기기의 출시 소식 표시를 즉시 차단하고 이미 표시된 출시 소식을 지웁니다. Firebase의 소식 그룹 해제는 네트워크 연결과 서버 처리가 완료된 뒤 적용될 수 있습니다. 수신을 끄거나 ‘모든 데이터 삭제’를 실행하는 것은 Firebase가 처리한 설치 ID 등 서버 정보의 즉시 삭제를 의미하지 않습니다. 관련 식별자의 보관·삭제에는 Firebase의 처리 절차가 적용됩니다.</p>
+<p>이 선택은 2항의 앱 이용 분석 설정과 별개입니다. 소식 수신을 끄더라도 기존 Firebase Analytics 처리가 함께 중단되지는 않습니다. 개인정보 관련 요청은 아래 7항의 문의 방법을 이용할 수 있습니다.</p>
+</section>
+<section>
 <h2>5. 서비스 제공자·국외 처리·보안</h2>
-<p>Google(Google Analytics for Firebase, Google 로그인·Drive, Google Play)과 RevenueCat을 위 목적에 사용합니다. Analytics에는 2항의 설정에 따른 추가 목적도 적용될 수 있습니다. Google과 관련 처리업체가 시설을 운영하는 국가 및 RevenueCat이 사용하는 미국 등 국외 인프라에서 정보가 처리·보관될 수 있습니다. 모든 정보를 대한민국에만 저장하도록 지정한 구조는 아닙니다.<br>
+<p>Google(Google Analytics for Firebase, Firebase Cloud Messaging, Google 로그인·Drive, Google Play)과 RevenueCat을 위 목적에 사용합니다. Analytics에는 2항의 설정에 따른 추가 목적도 적용될 수 있습니다. Google과 관련 처리업체가 시설을 운영하는 국가 및 RevenueCat이 사용하는 미국 등 국외 인프라에서 정보가 처리·보관될 수 있습니다. 모든 정보를 대한민국에만 저장하도록 지정한 구조는 아닙니다.<br>
 <br>외부 서비스와의 통신에는 HTTPS/TLS를 사용합니다. 로컬 기록 보호는 기기 운영체제의 저장소·접근 통제에 의존합니다. 종단 간 암호화된 백업을 제공한다고 보장하지 않습니다. 각 제공자의 처리 방식은 아래 공식 안내에서 확인할 수 있습니다.</p>
 </section>
 <section>
@@ -88,8 +95,15 @@
 <br>The backup choice feature in version 1.5.2 and later asks whether to restore an existing backup, replace it with this device’s records, or decide later. Automatic backup pauses while the choice is pending or checking fails. After backup is approved, the app attempts automatic backup when entering the background and opening the fasting completion screen, as well as manual backup. Disconnecting Google stops future backups but does not delete an existing backup.</p>
 </section>
 <section>
+<h2>4-1. Optional feature news — Firebase Cloud Messaging</h2>
+<p>In Android versions that support this feature, you can choose “New feature news” in Settings to receive announcements about major feature releases. It is off by default and separate from fasting and after-work reminders. You can use existing free features and your purchased Pro features without opting in.</p>
+<p>We use Google's Firebase Cloud Messaging (FCM) to deliver these messages. Firebase installation IDs and delivery registration identifiers, app version, and SDK/device information are processed. Subscription or unsubscription information for the Korean or English news group you select is sent to Firebase. The operator does not keep individual device tokens or a recipient list on a separate server. Fasting, reflection, action, health, and purchase records, names, and email addresses are not sent for news targeting or included in the announcements.</p>
+<p>Your choice, news language, and duplicate-notification history are stored on this device and excluded from Drive backups and Android device backups. A new installation or another device requires a new choice. Turning news off in the app immediately blocks release announcements on this device and removes release announcements already displayed. Leaving the Firebase news group may complete later when a network connection and server processing are available. Turning news off or using “Delete all data” does not mean that installation IDs or other information processed by Firebase are immediately deleted from its servers. Firebase's processes govern retention and deletion of those identifiers.</p>
+<p>This choice is separate from app analytics described in section 2. Turning news off does not also stop existing Firebase Analytics processing. You can contact us about privacy using the process in section 7.</p>
+</section>
+<section>
 <h2>5. Providers, international processing, and security</h2>
-<p>We use Google (Google Analytics for Firebase, Google sign-in, Drive, and Play) and RevenueCat for the purposes above. Analytics may also be processed for the additional purposes in section 2. Information may be processed and stored outside South Korea, including in countries where Google and its processors operate and in US infrastructure used by RevenueCat. We do not configure all data to remain in South Korea.<br>
+<p>We use Google (Google Analytics for Firebase, Firebase Cloud Messaging, Google sign-in, Drive, and Play) and RevenueCat for the purposes above. Analytics may also be processed for the additional purposes in section 2. Information may be processed and stored outside South Korea, including in countries where Google and its processors operate and in US infrastructure used by RevenueCat. We do not configure all data to remain in South Korea.<br>
 <br>Communications with external services use HTTPS/TLS. Local records rely on the device operating system’s storage and access controls. We do not promise end-to-end encrypted backups. Official provider information is linked below.</p>
 </section>
 <section>
